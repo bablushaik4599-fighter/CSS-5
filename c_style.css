@@ -1,0 +1,26 @@
+.heading{
+    color:rgb(17, 17, 31);
+    text-align: center;
+    font-size: 28px;
+    background-color: cadetblue;
+    border: 2px solid chocolate;
+}
+.btn{
+    background-color: rgb(88, 83, 82);
+    color:antiquewhite
+    border: none;
+    padding:10px 5px;
+}
+.danger{
+    background-color: rgb(247, 5, 5);
+}
+.info{
+    color:rgb(108, 165, 42);
+
+}
+.warning{
+    color: rgb(235, 223, 12);
+}
+.success{
+    color: brown;
+}
